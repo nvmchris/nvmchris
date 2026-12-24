@@ -1,23 +1,20 @@
-# Hi, I'm nvmchris 👋
+<img src="assets/banner.svg" width="100%" alt="nvmchris, spelled out by a violet patch cable threaded through a panel">
 
-I build self-hosted tools and small web apps that keep your data on your own machine.
-Mostly Rust, TypeScript and Python.
+I build self-hosted tools and small web apps that keep your data on your own machine. Mostly Rust, TypeScript and Python.
 
-## Projects
+<p>
+<a href="https://nvmchris.github.io/flowboard/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nvmchris/flowboard/main/docs/screenshot-dark.webp"><img src="https://raw.githubusercontent.com/nvmchris/flowboard/main/docs/screenshot-light.webp" width="59%" alt="Flowboard, a Kanban board with four columns of cards"></picture></a>
+<a href="https://github.com/nvmchris/finance-dashboard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nvmchris/finance-dashboard/main/docs/screenshot-dark.webp"><img src="https://raw.githubusercontent.com/nvmchris/finance-dashboard/main/docs/screenshot-light.webp" width="39%" alt="Saldo, a finance dashboard with cash flow, budgets and balance charts"></picture></a>
+</p>
 
-| Project | What it is | Built with |
-| --- | --- | --- |
-| **[homedeck](https://github.com/nvmchris/homedeck)** | Homelab dashboard in one small binary: service checks, Docker containers, system stats, weather and calendar | Rust |
-| **[Flowboard](https://github.com/nvmchris/flowboard)** · [live demo](https://nvmchris.github.io/flowboard/) | Offline-first Kanban board with drag & drop, WIP limits and undo/redo | TypeScript, React |
-| **[Saldo](https://github.com/nvmchris/finance-dashboard)** | Personal finance dashboard that reads your bank's CSV exports and never sends them anywhere | TypeScript |
-| **[pagehound](https://github.com/nvmchris/pagehound)** | Async web scraper: describe what you want in a short YAML recipe, get JSON or CSV | Python |
-| **[morse-trainer](https://github.com/nvmchris/morse-trainer)** · [try it](https://nvmchris.github.io/morse-trainer/) | Learn Morse code in the browser, keying with the space bar | JavaScript |
+**[Flowboard](https://github.com/nvmchris/flowboard)** is a Kanban board that works offline, with drag and drop, WIP limits and undo. [Open the live demo](https://nvmchris.github.io/flowboard/).
 
-## Tools I use
+**[Saldo](https://github.com/nvmchris/finance-dashboard)** turns your bank's CSV exports into budgets and charts. Nothing leaves your browser.
 
-![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+### Also on the rack
+
+**[homedeck](https://github.com/nvmchris/homedeck)** puts your whole homelab on one page: service checks, Docker containers, system stats, weather and calendar. One small Rust binary.
+
+**[pagehound](https://github.com/nvmchris/pagehound)** scrapes websites politely. Describe what you want in a short YAML recipe and get JSON or CSV back. Written in Python.
+
+**[morse-trainer](https://github.com/nvmchris/morse-trainer)** teaches you Morse code, keyed with your space bar. [Try it in the browser](https://nvmchris.github.io/morse-trainer/).
