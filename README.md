@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="nvmchris, spelled out by a violet patch cable threaded through a panel">
+<img src="assets/banner.svg" width="100%" alt="nvmchris, spelled out by a turquoise patch cable threaded through a purple panel">
 
 I build self-hosted tools and small web apps that keep your data on your own machine. Mostly Rust, TypeScript and Python.
 

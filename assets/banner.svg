@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 360" role="img" aria-labelledby="t">
-<title id="t">nvmchris, spelled out by a violet patch cable threaded through a panel</title>
+<title id="t">nvmchris, spelled out by a turquoise patch cable threaded through a purple panel</title>
 <style>
 path{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;animation:pull linear backwards}
-.shade{stroke:#7CC3CC;stroke-width:26;transform:translate(7px,10px)}
-.edge{stroke:#7A1450;stroke-width:26}
-.jacket{stroke:#BE2E85;stroke-width:20}
-.shine{stroke:#E58BC0;stroke-width:4;transform:translate(-4px,-4px)}
+.shade{stroke:#2A1060;stroke-width:26;transform:translate(7px,10px)}
+.edge{stroke:#0B7A78;stroke-width:26}
+.jacket{stroke:#1FC9C0;stroke-width:20}
+.shine{stroke:#A8F5EC;stroke-width:4;transform:translate(-4px,-4px)}
 .led{animation:on .01s 2.40s backwards}
 @keyframes pull{from{stroke-dashoffset:1;stroke-opacity:0}1%{stroke-opacity:1}to{stroke-dashoffset:0}}
-@keyframes on{from{fill:#1D2B4A}}
+@keyframes on{from{fill:#180938}}
 @media (prefers-reduced-motion:reduce){path,.led{animation:none}}
 </style>
-<rect width="1400" height="360" rx="14" fill="#A5DCE2"/>
+<rect width="1400" height="360" rx="14" fill="#43208A"/>
 <path class="shade" pathLength="1" d="M-30 310H100Q150 310 150 260V202C150 132 238 132 238 202V270" style="animation-duration:0.35s;animation-delay:0.20s"/>
 <path class="shade" pathLength="1" d="M300 140L342 256Q350 278 358 256L400 140" style="animation-duration:0.21s;animation-delay:0.55s"/>
 <path class="shade" pathLength="1" d="M462 270V202C462 132 538 132 538 202V270V202C538 132 614 132 614 202V270" style="animation-duration:0.43s;animation-delay:0.77s"/>
@@ -20,7 +20,7 @@ path{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;ani
 <path class="shade" pathLength="1" d="M1000 270V198C1000 154 1026 136 1062 144" style="animation-duration:0.21s;animation-delay:1.76s"/>
 <path class="shade" pathLength="1" d="M1116 144V270" style="animation-duration:0.14s;animation-delay:1.97s"/>
 <path class="shade" pathLength="1" d="M1176 250C1202 282 1268 278 1268 238C1268 192 1182 218 1182 172C1182 132 1242 130 1268 158" style="animation-duration:0.28s;animation-delay:2.12s"/>
-<g fill="#1D2B4A"><circle cx="238" cy="270" r="19"/><circle cx="300" cy="140" r="19"/><circle cx="400" cy="140" r="19"/><circle cx="462" cy="270" r="19"/><circle cx="538" cy="270" r="19"/><circle cx="614" cy="270" r="19"/><circle cx="772" cy="162" r="19"/><circle cx="772" cy="248" r="19"/><circle cx="850" cy="70" r="19"/><circle cx="850" cy="270" r="19"/><circle cx="938" cy="270" r="19"/><circle cx="1000" cy="270" r="19"/><circle cx="1062" cy="144" r="19"/><circle cx="1116" cy="144" r="19"/><circle cx="1116" cy="270" r="19"/><circle cx="1176" cy="250" r="19"/><circle cx="1268" cy="158" r="19"/></g>
+<g fill="#180938"><circle cx="238" cy="270" r="19"/><circle cx="300" cy="140" r="19"/><circle cx="400" cy="140" r="19"/><circle cx="462" cy="270" r="19"/><circle cx="538" cy="270" r="19"/><circle cx="614" cy="270" r="19"/><circle cx="772" cy="162" r="19"/><circle cx="772" cy="248" r="19"/><circle cx="850" cy="70" r="19"/><circle cx="850" cy="270" r="19"/><circle cx="938" cy="270" r="19"/><circle cx="1000" cy="270" r="19"/><circle cx="1062" cy="144" r="19"/><circle cx="1116" cy="144" r="19"/><circle cx="1116" cy="270" r="19"/><circle cx="1176" cy="250" r="19"/><circle cx="1268" cy="158" r="19"/></g>
 <path class="edge" pathLength="1" d="M-30 310H100Q150 310 150 260V202C150 132 238 132 238 202V270" style="animation-duration:0.35s;animation-delay:0.20s"/>
 <path class="edge" pathLength="1" d="M300 140L342 256Q350 278 358 256L400 140" style="animation-duration:0.21s;animation-delay:0.55s"/>
 <path class="edge" pathLength="1" d="M462 270V202C462 132 538 132 538 202V270V202C538 132 614 132 614 202V270" style="animation-duration:0.43s;animation-delay:0.77s"/>
@@ -45,5 +45,5 @@ path{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;ani
 <path class="shine" pathLength="1" d="M1000 270V198C1000 154 1026 136 1062 144" style="animation-duration:0.21s;animation-delay:1.76s"/>
 <path class="shine" pathLength="1" d="M1116 144V270" style="animation-duration:0.14s;animation-delay:1.97s"/>
 <path class="shine" pathLength="1" d="M1176 250C1202 282 1268 278 1268 238C1268 192 1182 218 1182 172C1182 132 1242 130 1268 158" style="animation-duration:0.28s;animation-delay:2.12s"/>
-<circle cx="1116" cy="88" r="19" fill="#1D2B4A"/><circle class="led" cx="1116" cy="88" r="11" fill="#C9F25E"/>
+<circle cx="1116" cy="88" r="19" fill="#180938"/><circle class="led" cx="1116" cy="88" r="11" fill="#E3CCFF"/>
 </svg>
